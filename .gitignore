@@ -1,0 +1,65 @@
+# Ignore OS-generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Ignore Node.js dependencies
+node_modules/
+
+# Ignore build and distribution directories
+dist/
+build/
+out/
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Ignore IDE specific files
+.idea/
+.vscode/
+*.swp
+*.swo
+*.sublime-workspace
+*.sublime-project
+
+# Ignore Python cache and virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Ignore log files and databases
+*.log
+*.sqlite
+*.sqlite3
+
+# Ignore environment files
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+
+# Ignore package manager files
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Ignore compiled source
+*.com
+*.class
+*.dll
+*.exe
+*.o
+*.so
+*.pyc
